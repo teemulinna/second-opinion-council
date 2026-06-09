@@ -1,0 +1,22 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["verdict", "blockers", "risks", "recommendations", "open_questions", "what_the_author_likely_missed", "confidence", "round", "session_id", "irresolvable"],
+  "properties": {
+    "verdict": {
+      "type": "string",
+      "enum": ["agree", "revise", "reject", "skip"],
+      "description": "skip = a second opinion is not warranted for this artifact"
+    },
+    "blockers":  {"type": "array", "items": {"type": "string"}, "description": "must-fix before proceeding"},
+    "risks":     {"type": "array", "items": {"type": "string"}},
+    "recommendations": {"type": "array", "items": {"type": "string"}},
+    "open_questions":  {"type": "array", "items": {"type": "string"}, "description": "include evidence_gaps: what evidence would change this decision"},
+    "what_the_author_likely_missed": {"type": "array", "items": {"type": "string"}, "description": "the cross-model delta — blind spots a same-family reviewer would share"},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1, "description": "<0.6 auto-escalates to human"},
+    "round":      {"type": "integer", "minimum": 1, "description": "debate round (hard cap 3)"},
+    "session_id": {"type": "string"},
+    "irresolvable": {"type": "boolean", "description": "true = values-based disagreement; skip debate, escalate to human"}
+  }
+}
