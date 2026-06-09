@@ -58,6 +58,34 @@ It returns a structured verdict:
 
 ---
 
+## Usage example
+
+Put any artifact in front of a role and get a structured critique back. Here is the full loop on a deliberately generic PRD ([`examples/sample-prd.md`](examples/sample-prd.md)):
+
+> **PRD: CSV export for reports** — *"Users keep asking to 'get the data out.' Add an 'Export to CSV' button to every report page. Success = the button works and downloads a file. Ship to all users next sprint."*
+
+In Claude Code you can simply say *"give me a second opinion on this PRD"* (the `so-product` skill auto-triggers), or call the engine directly:
+
+```bash
+~/.claude/skills/second-opinion/scripts/ask-codex.sh \
+  --role product --files examples/sample-prd.md \
+  --task "Second opinion on this PRD."
+```
+
+A *different* model (GPT) reads it as a skeptical Head of Product and answers in one pass:
+
+![Product second opinion: GPT rejects the PRD, lists blockers, what the author likely missed, and the evidence that would change the decision](docs/img/example-verdict.svg)
+
+The same verdict is emitted as machine-readable JSON (validated against [`verdict.schema.json`](skills/second-opinion/references/schema/verdict.schema.json)), so Claude can act on it programmatically — integrate the blockers, open a debate round, or escalate:
+
+![Structured verdict JSON conforming to verdict.schema.json](docs/img/example-json.svg)
+
+Notice what makes it more than a rubber stamp: it refuses *"success = the button works"* (an output, not an outcome), it **demands the evidence that would change the decision**, and it surfaces **what the author likely missed** — the cross-model delta. Swap `--role product` for `security`, `architect`, `ux`, `data`, … to get the same treatment from a different expert. The sample is generic on purpose: point it at your own PRD, ADR, diff, threat model, or funnel.
+
+<sub>Screenshots rendered from a real `ask-codex.sh` run (gpt-5.4-mini for the demo); your results will vary by model and artifact.</sub>
+
+---
+
 ## The council — 17 sharply-differentiated roles
 
 Each role is pinned to **one artifact + the single question it answers**, so they can't collapse into interchangeable "expert costume." Product and human-facing roles are first-class, not an afterthought — for a non-coder product owner, that's where a second opinion decorrelates most.

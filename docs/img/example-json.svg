@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="492" viewBox="0 0 784 492" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect x="0" y="0" width="784" height="492" rx="11" fill="#14141c"/>
+<rect x="0" y="0" width="784" height="36" rx="11" fill="#23232f"/>
+<rect x="0" y="25" width="784" height="11" fill="#23232f"/>
+<circle cx="18" cy="18" r="6" fill="#ff5f56"/>
+<circle cx="36" cy="18" r="6" fill="#ffbd2e"/>
+<circle cx="54" cy="18" r="6" fill="#27c93f"/>
+<text x="392" y="22" fill="#8a8aa6" font-size="12" text-anchor="middle">verdict.json  -  structured output</text>
+<text x="18" y="67" fill="#6b7089" font-size="13"># structured verdict -- validated against verdict.schema.json</text>
+<text x="18" y="87" fill="#6b7089" font-size="13"># (Claude acts on this programmatically; strings/arrays trimmed here)</text>
+<text x="18" y="107" fill="#cdd0e0" font-size="13"></text>
+<text x="18" y="127" fill="#cdd0e0" font-size="13">{</text>
+<text x="18" y="147" fill="#c6c9dc" font-size="13">  &quot;verdict&quot;: &quot;reject&quot;,</text>
+<text x="18" y="167" fill="#c6c9dc" font-size="13">  &quot;confidence&quot;: 0.95,</text>
+<text x="18" y="187" fill="#c6c9dc" font-size="13">  &quot;round&quot;: 1,</text>
+<text x="18" y="207" fill="#c6c9dc" font-size="13">  &quot;session_id&quot;: &quot;cli-63044&quot;,</text>
+<text x="18" y="227" fill="#c6c9dc" font-size="13">  &quot;irresolvable&quot;: false,</text>
+<text x="18" y="247" fill="#c6c9dc" font-size="13">  &quot;blockers&quot;: [</text>
+<text x="18" y="267" fill="#cdd0e0" font-size="13">    &quot;This is framed as an output request (&#x27;add an Export to CSV but...&quot;,</text>
+<text x="18" y="287" fill="#c6c9dc" font-size="13">    &quot;The PRD has no customer evidence: no segment, frequency, urgen...&quot;</text>
+<text x="18" y="307" fill="#cdd0e0" font-size="13">  ],</text>
+<text x="18" y="327" fill="#c6c9dc" font-size="13">  &quot;what_the_author_likely_missed&quot;: [</text>
+<text x="18" y="347" fill="#cdd0e0" font-size="13">    &quot;They treated a feature request as a validated product need, bu...&quot;,</text>
+<text x="18" y="367" fill="#cdd0e0" font-size="13">    &quot;They missed the difference between shipping a download button ...&quot;</text>
+<text x="18" y="387" fill="#cdd0e0" font-size="13">  ],</text>
+<text x="18" y="407" fill="#c6c9dc" font-size="13">  &quot;open_questions&quot;: [</text>
+<text x="18" y="427" fill="#cdd0e0" font-size="13">    &quot;Who is requesting this export, for which report pages, and how...&quot;</text>
+<text x="18" y="447" fill="#cdd0e0" font-size="13">  ]</text>
+<text x="18" y="467" fill="#cdd0e0" font-size="13">}</text>
+</svg>

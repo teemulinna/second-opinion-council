@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="784" height="552" viewBox="0 0 784 552" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<rect x="0" y="0" width="784" height="552" rx="11" fill="#14141c"/>
+<rect x="0" y="0" width="784" height="36" rx="11" fill="#23232f"/>
+<rect x="0" y="25" width="784" height="11" fill="#23232f"/>
+<circle cx="18" cy="18" r="6" fill="#ff5f56"/>
+<circle cx="36" cy="18" r="6" fill="#ffbd2e"/>
+<circle cx="54" cy="18" r="6" fill="#27c93f"/>
+<text x="392" y="22" fill="#8a8aa6" font-size="12" text-anchor="middle">ask-codex.sh  -  product role</text>
+<text x="18" y="67" fill="#27c93f" font-size="13">$ ask-codex.sh --role product --files prd.md \</text>
+<text x="18" y="87" fill="#7fd6c2" font-size="13">      --task &quot;Second opinion on this PRD.&quot;</text>
+<text x="18" y="107" fill="#cdd0e0" font-size="13"></text>
+<text x="18" y="127" fill="#7fd6c2" font-size="13">  -- product . gpt-5.4 . cross-model second opinion (codex / GPT) --</text>
+<text x="18" y="147" fill="#cdd0e0" font-size="13"></text>
+<text x="18" y="167" fill="#ff8a8a" font-size="13">  verdict: reject        confidence: 0.95</text>
+<text x="18" y="187" fill="#cdd0e0" font-size="13"></text>
+<text x="18" y="207" fill="#cdd0e0" font-size="13">  blockers</text>
+<text x="18" y="227" fill="#c6c9dc" font-size="13">   * This is framed as an output request (&#x27;add an Export to CSV button&#x27;) with no stated use</text>
+<text x="18" y="247" fill="#c6c9dc" font-size="13">   * The PRD has no customer evidence: no segment, frequency, urgency, or examples of the r</text>
+<text x="18" y="267" fill="#c6c9dc" font-size="13">   * Success is defined as &#x27;the button works and downloads a file&#x27;, which measures implemen</text>
+<text x="18" y="287" fill="#c6c9dc" font-size="13">   * Scope is too broad and premature: &#x27;every report page&#x27; and &#x27;ship to all users next spri</text>
+<text x="18" y="307" fill="#c6c9dc" font-size="13">   * No build-vs-buy / don&#x27;t-build evaluation is present. If the goal is to let users extra</text>
+<text x="18" y="327" fill="#cdd0e0" font-size="13"></text>
+<text x="18" y="347" fill="#cdd0e0" font-size="13">  what the author likely missed</text>
+<text x="18" y="367" fill="#c6c9dc" font-size="13">   * They treated a feature request as a validated product need, but the artifact contains </text>
+<text x="18" y="387" fill="#c6c9dc" font-size="13">   * They missed the difference between shipping a download button and proving a business o</text>
+<text x="18" y="407" fill="#c6c9dc" font-size="13">   * They likely assumed &#x27;every report page&#x27; is an acceptable scope, but report export usua</text>
+<text x="18" y="427" fill="#c6c9dc" font-size="13">   * They did not articulate the decision criterion for not building, so the team cannot co</text>
+<text x="18" y="447" fill="#c6c9dc" font-size="13">   * A same-family reviewer would also likely over-index on easy implementation and under-s</text>
+<text x="18" y="467" fill="#cdd0e0" font-size="13"></text>
+<text x="18" y="487" fill="#cdd0e0" font-size="13">  evidence that would change the decision</text>
+<text x="18" y="507" fill="#c6c9dc" font-size="13">   * Who is requesting this export, for which report pages, and how often do they hit this </text>
+<text x="18" y="527" fill="#c6c9dc" font-size="13">   * What job are they trying to do by exporting data, and what would success look like for</text>
+</svg>
