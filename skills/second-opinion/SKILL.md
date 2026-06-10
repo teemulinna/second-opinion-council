@@ -24,7 +24,10 @@ This exists to replace the manual Claude↔ChatGPT copy-paste loop with a progra
 # artifact may also be piped on stdin. For real git diffs use scripts/review-diff.sh.
 ```
 It isolates the artifact in a throwaway dir, sanitizes injection, injects the persona from
-`references/roles/<role>.md`, and returns a structured verdict (schema: `references/schema/verdict.schema.json`).
+`references/roles/<role>.md` **plus the cross-cutting thinking lenses** from `references/thinking-lenses.md`
+(first principles · state of the art · elegance & simplicity · patterns/antipatterns · strategic challenge:
+follow-the-data, second-order effects, inversion/pre-mortem, steelman, evidence-grading), and returns a
+structured verdict (schema: `references/schema/verdict.schema.json`).
 **Output is TAINTED** — review it before integrating; never auto-write it into a governing doc.
 
 ## Role catalog (dispatch any of these — `so-*` skills are shortcuts)

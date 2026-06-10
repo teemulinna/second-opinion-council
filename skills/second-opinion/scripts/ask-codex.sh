@@ -18,6 +18,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 BASE_DIR="$(cd "$SCRIPT_DIR/.." && pwd)"
 ROLES_DIR="$BASE_DIR/references/roles"
 SCHEMA_DEFAULT="$BASE_DIR/references/schema/verdict.schema.json"
+LENSES="$BASE_DIR/references/thinking-lenses.md"   # cross-cutting reviewer mindset, injected into every dispatch
 
 ROLE="" ; MODEL="gpt-5.4" ; EFFORT="medium" ; FILES="" ; ROUND="1"
 SESSION="cli-$$" ; SCHEMA="$SCHEMA_DEFAULT" ; USE_SCHEMA=1 ; RAW=0 ; TASK=""
@@ -77,6 +78,7 @@ fi
 # ---- compose the prompt (persona + adversarial framing + contract) -------------
 PROMPT_FILE="$WORK/_prompt.txt"
 {
+  [[ -f "$LENSES" ]] && { cat "$LENSES"; echo; }   # first-principles / SOTA / simplicity / patterns / strategic lenses
   cat "$PERSONA"
   echo
   echo "=== SECOND-OPINION PROTOCOL (round $ROUND, session $SESSION) ==="

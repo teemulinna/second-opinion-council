@@ -114,6 +114,20 @@ Each `so-*` skill is a thin entry point; the heavy persona content lives in `sec
 
 ---
 
+## Every reviewer reasons from first principles
+
+On top of its domain persona, every dispatch injects a shared set of **cross-cutting thinking lenses** ([`thinking-lenses.md`](skills/second-opinion/references/thinking-lenses.md)) — so a reviewer behaves like a staff+ generalist, not a checklist:
+
+- **First principles** — strip to irreducible truths; reject "best practice" that has no mechanism behind it.
+- **State of the art** — measure against what the best practitioners do *now*, not five-year-old folklore.
+- **Elegance & simplicity** — separate *essential* from *accidental* complexity. (A real line from a run: *"`no eviction` is not simplicity; it is deferred failure."*)
+- **Patterns / antipatterns** — is the pattern *earning* its complexity, or cargo-culted? "Clever" ≠ "right."
+- **Strategic challenge** — follow the data & find the seams, trace 2nd/3rd-order effects, **invert** (pre-mortem), **steelman then attack**, and grade evidence (*"names lie; code and data don't"*).
+
+The lenses exist for one reason: to make the critique **decorrelated** from the author's own model. If a finding is something Claude would already have said, it added nothing.
+
+---
+
 ## The routing algorithm — two axes
 
 Picking the reviewer is a function of **two independent axes**:
